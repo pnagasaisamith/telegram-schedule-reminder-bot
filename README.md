@@ -1,3 +1,5 @@
+<img src="assets/banner.png" width="100%" alt="Telegram schedule reminder bot" />
+
 # Telegram Schedule Reminder Bot
 
 A private Telegram bot that messages you the moment each activity in your timetable starts,
