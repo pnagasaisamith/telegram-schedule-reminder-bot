@@ -1,0 +1,137 @@
+{
+  "timezone": "Asia/Kolkata",
+
+  "settings": {
+    "brand": "MY WEEK PLAN",
+    "tick_seconds": 5,
+    "late_grace_seconds": 120,
+    "startup_message": true,
+
+    "nag": {
+      "enabled": true,
+      "first_interval_min": 5,
+      "first_count": 3,
+      "escalated_interval_min": 1,
+      "max_minutes_when_no_end": 30,
+      "delete_previous": true,
+      "categories_off": ["sleep", "exam", "free", "break"]
+    },
+
+    "halfway_checkin": { "enabled": false, "min_duration_min": 120 },
+    "completion_prompt": { "enabled": false },
+    "daily_summary": { "enabled": true, "time": "21:30", "default_bedtime": "23:00" }
+  },
+
+  "days": {
+    "2026-10-19": {
+      "note": "Week 1 - Monday",
+      "tasks": [
+        { "start": "05:00", "end": "06:00", "title": "Gym", "category": "gym", "action": "Warm up, finish your full workout, log it, then drink water." },
+        { "start": "06:00", "end": "07:00", "title": "Bath, breakfast, and get ready", "category": "routine", "action": "Bath, eat a proper breakfast, and have your study material on the desk by 7:00." },
+        { "start": "07:00", "end": "11:30", "title": "Exam preparation: concepts and questions", "category": "study", "action": "Study the topic, answer questions without notes, and record mistakes." },
+        { "start": "11:30", "end": "12:30", "title": "Lunch and get ready", "category": "meal", "action": "Eat lunch, then get ready and pack your bag for college." },
+        { "start": "13:00", "end": "16:30", "title": "College", "category": "college", "action": "Be there on time with ID, notes, and charger." },
+        { "start": "16:30", "end": "18:00", "title": "Return, food, and rest", "category": "meal", "action": "Travel back, eat, and rest properly before client work." },
+        { "start": "18:00", "end": "19:00", "title": "Client research and gather requirements", "category": "client", "action": "Collect the client's requirements and write them as a short checklist." },
+        { "start": "19:00", "end": "22:00", "title": "Dinner, relaxation, and free time", "category": "free", "action": "Eat dinner and relax. This is planned rest." },
+        { "start": "22:00", "end": "22:30", "title": "Prepare Tuesday's materials", "category": "planning", "action": "Lay out Tuesday's notes, links, and tasks so you can start without setup." },
+        { "start": "22:30", "title": "Sleep", "category": "sleep", "action": "Phone away, lights out. Sleep protects tomorrow." }
+      ]
+    },
+
+    "2026-10-20": {
+      "note": "Week 1 - Tuesday. Holiday according to the current plan.",
+      "tasks": [
+        { "start": "09:00", "end": "09:30", "title": "Wake up, wash, and breakfast", "category": "routine", "action": "Get up, wash, and eat breakfast before starting work." },
+        { "start": "09:30", "end": "12:30", "title": "Client research", "category": "client", "action": "Research the client's domain and note down questions and ideas." },
+        { "start": "12:30", "end": "13:30", "title": "Lunch and break", "category": "meal", "action": "Eat lunch and step away from the screen." },
+        { "start": "13:30", "end": "15:30", "title": "DSA basics", "category": "study", "action": "Learn one basic topic, then solve problems on it without looking at solutions." },
+        { "start": "15:30", "end": "16:00", "title": "Break", "category": "break", "action": "Stretch, drink water, and rest your eyes." },
+        { "start": "16:00", "end": "18:30", "title": "M3: first topic and worked examples", "category": "study", "action": "Read the first topic, then work through the examples on paper." },
+        { "start": "18:30", "end": "20:30", "title": "Dinner and free time", "category": "free", "action": "Eat dinner and relax. This is planned rest." },
+        { "start": "20:30", "end": "21:00", "title": "Review learning", "category": "review", "action": "Write what you learned today and what is still unclear." },
+        { "start": "23:00", "title": "Sleep target", "category": "sleep", "action": "Wrap up and sleep. Tomorrow starts with the 5:00 AM gym." }
+      ]
+    },
+
+    "2026-10-21": {
+      "note": "Week 1 - Wednesday",
+      "tasks": [
+        { "start": "05:00", "end": "06:00", "title": "Gym", "category": "gym", "action": "Warm up, finish your full workout, log it, then drink water." },
+        { "start": "06:00", "end": "07:00", "title": "Bath and breakfast", "category": "routine", "action": "Bath and eat a proper breakfast." },
+        { "start": "07:00", "end": "08:15", "title": "Finish client research and write up the findings", "category": "client", "action": "Finish the research notes and send them to Claude before you leave." },
+        { "start": "08:15", "end": "08:45", "title": "Get ready and commute", "category": "commute", "action": "Get ready and leave on time." },
+        { "start": "09:00", "end": "16:30", "title": "College", "category": "college", "action": "Be there on time with ID, notes, and charger." },
+        { "start": "16:30", "end": "17:00", "title": "Return and snack", "category": "meal", "action": "Travel back, eat a snack, and reset." },
+        { "start": "17:00", "end": "19:00", "title": "M3 concepts and problems", "category": "study", "action": "Revise the concept, then solve problems and record your mistakes." },
+        { "start": "19:00", "end": "19:30", "title": "Dinner break", "category": "meal", "action": "Eat dinner and take a proper break." },
+        { "start": "19:30", "end": "21:00", "title": "DSA practice", "category": "study", "action": "Solve DSA problems, timed, and note the ones you got wrong." },
+        { "start": "21:00", "end": "21:15", "title": "Check client follow-ups", "category": "client", "action": "Check client messages and reply or note what is pending." },
+        { "start": "22:30", "title": "Sleep target", "category": "sleep", "action": "Phone away, lights out. Sleep protects tomorrow." }
+      ]
+    },
+
+    "2026-10-22": {
+      "note": "Week 1 - Thursday",
+      "tasks": [
+        { "start": "05:00", "end": "06:00", "title": "Gym", "category": "gym", "conditional": "only if rested", "action": "Train only if you feel rested. If not, skip it without guilt and recover." },
+        { "start": "06:00", "end": "07:00", "title": "Bath and breakfast", "category": "routine", "action": "Bath and eat a proper breakfast." },
+        { "start": "08:00", "end": "12:30", "title": "College", "category": "college", "action": "Be there on time with ID, notes, and charger." },
+        { "start": "12:30", "end": "14:00", "title": "Lunch and rest", "category": "meal", "action": "Eat lunch and rest properly before studying." },
+        { "start": "14:00", "end": "16:00", "title": "M3 focused practice", "category": "study", "action": "Solve M3 problems in a focused block and record mistakes." },
+        { "start": "16:00", "end": "16:30", "title": "Break", "category": "break", "action": "Stretch, drink water, and rest your eyes." },
+        { "start": "16:30", "end": "17:30", "title": "DSA basics", "category": "study", "action": "Revise one basic topic and solve a few problems." },
+        { "start": "17:30", "end": "19:00", "title": "Dinner and reset", "category": "meal", "action": "Eat dinner and reset before the NPTEL session." },
+        { "start": "19:00", "end": "21:30", "title": "NPTEL assignment questions and revision", "category": "study", "action": "Solve assignment questions first, then revise the topics you got wrong." },
+        { "start": "21:30", "end": "22:00", "title": "Confirm exam arrangements", "category": "planning", "action": "Confirm NPTEL subject, venue, and timing for Friday and Saturday, and update schedule.json." },
+        { "start": "22:30", "title": "Sleep target", "category": "sleep", "action": "Phone away, lights out. Tomorrow is exam prep." }
+      ]
+    },
+
+    "2026-10-23": {
+      "note": "Week 1 - Friday. NPTEL exam subject and venue still to be confirmed.",
+      "tasks": [
+        { "start": "08:00", "end": "09:00", "title": "Wake up, breakfast, and settle", "category": "routine", "action": "Get up, eat, and settle in without rushing." },
+        { "start": "09:00", "end": "11:30", "title": "NPTEL revision: assignment questions", "category": "study", "action": "Redo assignment questions without notes and mark the weak topics." },
+        { "start": "11:30", "end": "12:30", "title": "Lunch and prepare", "category": "meal", "action": "Eat lunch and pack ID, hall ticket, pens, and water." },
+        { "start": "12:30", "end": "13:30", "title": "Travel or exam setup", "category": "commute", "action": "Leave on time or set up your exam space and check your connection." },
+        { "start": "14:00", "end": "17:00", "title": "NPTEL exam", "category": "exam", "unconfirmed": "Subject and venue to be confirmed", "action": "Exam starts. Stay calm and read each question twice." },
+        { "start": "17:00", "end": "18:30", "title": "Food and recovery", "category": "meal", "action": "Eat and rest. Do not review the exam yet." },
+        { "start": "18:30", "end": "21:00", "title": "Prepare for Saturday's NPTEL exam", "category": "study", "action": "Revise the Saturday subject: key topics first, then assignment questions." },
+        { "start": "21:00", "end": "22:00", "title": "Break", "category": "break", "action": "Step away from studying and relax." },
+        { "start": "22:00", "end": "24:00", "title": "Review of missed questions", "category": "review", "optional": true, "action": "Optional: review the questions you missed. Stop if you are exhausted." },
+        { "start": "24:00", "title": "Sleep target (by midnight)", "category": "sleep", "action": "Prefer sleeping by midnight. Do not force an all-nighter if you are exhausted." }
+      ]
+    },
+
+    "2026-10-24": {
+      "note": "Week 1 - Saturday. The NPTEL exam slot is not confirmed.",
+      "tasks": [
+        { "start": "07:30", "end": "08:30", "title": "Wake up, breakfast, and prepare", "category": "routine", "action": "Get up, eat, and pack what you need for the day." },
+        { "start": "09:00", "end": "12:30", "title": "College (according to your timetable)", "category": "college", "action": "Attend college as per your timetable." },
+        { "start": "12:30", "end": "13:30", "title": "Lunch and exam preparation", "category": "meal", "action": "Eat lunch, then do a short final check of your exam material." },
+        { "start": "14:00", "end": "17:00", "title": "NPTEL exam", "category": "exam", "unconfirmed": "Slot not confirmed. Confirm it before relying on this time", "action": "If this is your confirmed slot, the exam starts now. Stay calm and read each question twice." },
+        { "start": "17:00", "end": "19:00", "title": "Travel, food, and rest", "category": "break", "action": "Travel back, eat, and rest." },
+        { "start": "19:00", "end": "20:00", "title": "Light revision", "category": "study", "conditional": "only if another exam remains", "action": "Do light revision only if you have another exam. Otherwise rest." },
+        { "start": "20:00", "end": "22:00", "title": "Dinner and recovery", "category": "meal", "action": "Eat dinner and recover. You earned it." },
+        { "start": "22:30", "title": "Sleep target", "category": "sleep", "action": "Phone away, lights out." }
+      ]
+    },
+
+    "2026-10-25": {
+      "note": "Week 1 - Sunday",
+      "tasks": [
+        { "start": "08:30", "end": "09:30", "title": "Wake up, breakfast, and recover", "category": "routine", "action": "Get up slowly, eat, and recover." },
+        { "start": "10:00", "end": "11:00", "title": "M3 practice", "category": "study", "action": "Solve M3 problems and record your mistakes." },
+        { "start": "11:00", "end": "12:00", "title": "DSA practice", "category": "study", "action": "Solve DSA problems and note the ones you got wrong." },
+        { "start": "12:00", "end": "14:00", "title": "Lunch and rest", "category": "meal", "action": "Eat lunch and rest." },
+        { "start": "14:00", "end": "15:00", "title": "Review NPTEL mistakes and assignment questions", "category": "review", "action": "Go through the questions you got wrong and write the correct approach." },
+        { "start": "15:00", "end": "17:00", "title": "Free time, nap, or personal tasks", "category": "free", "action": "Nap, rest, or do personal tasks. This is planned rest." },
+        { "start": "17:00", "end": "17:30", "title": "Review the week's progress", "category": "review", "action": "List what got done, what got skipped, and why." },
+        { "start": "17:30", "end": "18:00", "title": "Plan October 26-November 1", "category": "planning", "action": "Write next week's plan into a new file in the schedules folder." },
+        { "when": "Evening", "title": "Relax, eat, and prepare for Monday", "category": "free", "action": "Relax, eat, and lay out Monday's things. No fixed time yet." },
+        { "start": "22:30", "title": "Sleep target", "category": "sleep", "action": "Phone away, lights out. Monday starts with the 5:00 AM gym." }
+      ]
+    }
+  }
+}
